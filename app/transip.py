@@ -423,7 +423,7 @@ class TransIPClient:
                 )
                 continue
 
-            response = self.session.patch(
+            response = self.session.put(
                 url,
                 json={
                     "dnsEntries": dns_entries,
